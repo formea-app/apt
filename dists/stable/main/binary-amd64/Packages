@@ -1,0 +1,40 @@
+Package: formea
+Architecture: amd64
+Version: 1.0.0
+Priority: optional
+Section: education
+Maintainer: Formea <support@formea.io>
+Installed-Size: 54472
+Depends: libc6 (>= 2.35), libstdc++6, libgtk-3-0, libsecret-1-0, libgstreamer1.0-0, libgstreamer-plugins-base1.0-0, liblzma5, libegl1, libgles2, libgl1-mesa-dri, xdg-utils
+Recommends: gstreamer1.0-plugins-good, gnome-keyring | kwalletmanager, pulseaudio-utils, ffmpeg
+Filename: pool/main/f/formea/formea_1.0.0_amd64.deb
+Size: 16724876
+MD5sum: b9bcf545ba6fd9e37d12ea5598064522
+SHA1: fff207906471357f76e04a843c425524a587bdf2
+SHA256: 87bad6883f4507eac859acab2354735e923db3e02e23b944085a194818e970f5
+SHA512: 563ccef1d19f7ae239de6f7d04395d2fd3fce0e52a949a68855372d130f2ac87275d9701ea0cd271a42b8e4955277b183f0a1df4466e78b0ecb58a06d39279e9
+Homepage: https://www.formea.io
+Description: Handwritten notes, diagrams and an infinite whiteboard
+ Notebooks to write by hand, engineering diagrams and an endless board on
+ the same page. Documents stay on your computer.
+
+Package: formea
+Architecture: amd64
+Version: 1.0.3
+Priority: optional
+Section: education
+Maintainer: Formea <support@formea.io>
+Installed-Size: 54592
+Depends: libc6 (>= 2.35), libstdc++6, libgtk-3-0, libsecret-1-0, libgstreamer1.0-0, libgstreamer-plugins-base1.0-0, liblzma5, libegl1, libgles2, libgl1-mesa-dri, xdg-utils
+Recommends: gstreamer1.0-plugins-good, gnome-keyring | kwalletmanager, pulseaudio-utils, ffmpeg
+Filename: pool/main/f/formea/formea_1.0.3_amd64.deb
+Size: 16781148
+MD5sum: 702ec43bb0f90e02bd54fd2ed2ae4e95
+SHA1: 9ffcf6f2f99d0d260c39c2a7b07e08c15a45c5b9
+SHA256: a690bee75717658e5346c28ce64603e9e2d2669e2fb954d7524a8236536d9c32
+SHA512: 80c838f8b2684aa4bcbf903777620f5ae1237cff9aec6d4c7a9579862f1041339c7e32c1fe0768041c4bc99ca13b30c4cd68cf661eaaac1d5c5621ddea9bb650
+Homepage: https://www.formea.io
+Description: Handwritten notes, diagrams and an infinite whiteboard
+ Notebooks to write by hand, engineering diagrams and an endless board on
+ the same page. Documents stay on your computer.
+

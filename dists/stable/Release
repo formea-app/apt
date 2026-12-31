@@ -1,0 +1,20 @@
+Acquire-By-Hash: yes
+Architectures: amd64
+Codename: stable
+Components: main
+Date: Thu, 31 Dec 2026 20:55:10 +0000
+Label: Formea
+Origin: Formea
+Suite: stable
+MD5Sum:
+ 3e406874cc32febb0bbe96aa36e43887             2014 main/binary-amd64/Packages
+ 1db7183cf68a6a71e3d8e6e3a52e39a2              876 main/binary-amd64/Packages.gz
+SHA1:
+ fbdf6eb0f509efa70d04546fc7082fd0f42443c3             2014 main/binary-amd64/Packages
+ 03dc88567cdea04a6096e04d894cbdeaf23beab8              876 main/binary-amd64/Packages.gz
+SHA256:
+ bc5eb4b257aa0dd49e742750a5a42fc6be971a1c923e0dddef068d7018b52af8             2014 main/binary-amd64/Packages
+ c2c1f3c58d3afe0cb8c553bfa7ed7182587039dac4553637273868931a8dff9d              876 main/binary-amd64/Packages.gz
+SHA512:
+ ab6b11d628c47f9e3ee8d88981faa2817793e8a6dd31bd34ccf1032375eb9ca52ff731d2eb8f875b0944763c3f0859a98d0da54a7f22e78a483c43e663adbf02             2014 main/binary-amd64/Packages
+ ed1f772fe9ee94ddbe4d23aabf47671e96dcd1d7f565ac26768681c730f3234ae2d0119acaac32b4c87646ed1488e8f9ea5293c730fcffd4941eb7327376ae95              876 main/binary-amd64/Packages.gz
